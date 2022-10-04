@@ -1,1 +1,1 @@
-Welcome to the springboot_microservices_mongodb_kafka wiki!
+![20221004_121428_0000](https://user-images.githubusercontent.com/10989313/193928211-a08d7c56-0989-4787-a3ed-281eb4536e20.png)
